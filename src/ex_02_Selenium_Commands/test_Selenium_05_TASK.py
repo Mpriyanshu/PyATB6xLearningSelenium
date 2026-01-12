@@ -1,19 +1,25 @@
+import time
 from selenium import webdriver
-import allure
-import pytest
-
-@allure.title(" Print tht Page Source of thr page")
-def test_selenium():
-    # Selenium 4
-    driver = webdriver.Edge()
-    driver.get("https://katalon-demo-cura.herokuapp.com/") # Navigate to url
-    page_source_as_html = driver.page_source
-    print(driver.title)
-    print(driver.current_url)
-    assert "CURA Healthcare Service" in page_source_as_html
+from selenium.webdriver.chrome.options import Options
 
 
-
+def test_chrome_current_url_verification():
+    driver = webdriver.Chrome()
+    driver.get("https://katalon-demo-cura.herokuapp.com/")
+    assert driver.current_url == "https://katalon-demo-cura.herokuapp.com/"
+    time.sleep(10)
     driver.quit()
 
+def test_edge_current_url_verification():
+    driver = webdriver.Edge()
+    driver.get("https://katalon-demo-cura.herokuapp.com/")
+    assert driver.current_url == "https://katalon-demo-cura.herokuapp.com/"
+    time.sleep(10)
+    driver.quit()
 
+def test_firefox_current_url_verification():
+    driver = webdriver.Firefox()
+    driver.get("https://katalon-demo-cura.herokuapp.com/")
+    assert driver.current_url == "https://katalon-demo-cura.herokuapp.com/"
+    time.sleep(10)
+    driver.quit()
