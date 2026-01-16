@@ -4,10 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="3feff77d-6fed-4c41-9714-c1cf8c7ed2f5" name="Changes" comment="25 dec mini project 2 task">
-      <change afterPath="$PROJECT_DIR$/src/ex_04_Selenium_Locators_Project/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/ex_04_Selenium_Locators_Project/test_Selenium_11_Projects_VWO.py" afterDir="false" />
+    <list default="true" id="3feff77d-6fed-4c41-9714-c1cf8c7ed2f5" name="Changes" comment="6 jan code">
+      <change afterPath="$PROJECT_DIR$/src/ex_04_Selenium_Locators_Project/test_Selenium_12_Projects_VWO_FT.py" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ex_04_Selenium_Locators_Project/test_Selenium_11_Projects_VWO.py" beforeDir="false" afterPath="$PROJECT_DIR$/src/ex_04_Selenium_Locators_Project/test_Selenium_11_Projects_VWO.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -55,6 +55,8 @@
     "Python tests.Python tests for src.ex_02_Selenium_Commands.test_Selenium_08_Project_1.test_project_1_katalon.executor": "Run",
     "Python tests.Python tests for src.ex_03_Selenium_Mini_Projects_Locators.test_Selenium_08_Project_1.test_project_1_katalon_positive.executor": "Run",
     "Python tests.Python tests for src.ex_03_Selenium_Mini_Projects_Locators.test_Selenium_09_Project_2.test_project_1_katalon_negative.executor": "Run",
+    "Python tests.Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_11_Projects_VWO.test_verify_login_app_vwo.executor": "Run",
+    "Python tests.Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_12_Projects_VWO_FT.test_negative_vwo_free_trail_project3.executor": "Run",
     "Python tests.Python tests for src.task.mini_project_1_selenium.test_mini_project_1_vwo_negative.executor": "Run",
     "Python tests.Python tests for src.task.mini_project_2_Selenium.test_project_2_IDrive360_positive.executor": "Run",
     "Python tests.Python tests for src.task.mini_project_2_Selenium.test_project_2_idrive360_positive.executor": "Run",
@@ -73,8 +75,8 @@
       <recent name="C:\Users\Abc\PycharmProjects\PyATB6xLearningSelenium\src\ex_03_Selenium_Mini_Projects_Locators" />
     </key>
   </component>
-  <component name="RunManager" selected="Python tests.Python tests for src.task.mini_project_2_Selenium.test_project_2_idrive360_positive">
-    <configuration name="Python tests for src.ex_03_Selenium_Mini_Projects_Locators.test_Selenium_08_Project_1.test_project_1_katalon_positive" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+  <component name="RunManager" selected="Python tests.Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_12_Projects_VWO_FT.test_negative_vwo_free_trail_project3">
+    <configuration name="Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_11_Projects_VWO.test_verify_login_app_vwo" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PyATB6xLearningSelenium" />
       <option name="ENV_FILES" value="" />
       <option name="INTERPRETER_OPTIONS" value="" />
@@ -85,7 +87,22 @@
       <option name="ADD_CONTENT_ROOTS" value="true" />
       <option name="ADD_SOURCE_ROOTS" value="true" />
       <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;src.ex_03_Selenium_Mini_Projects_Locators.test_Selenium_08_Project_1.test_project_1_katalon_positive&quot;" />
+      <option name="_new_target" value="&quot;src.ex_04_Selenium_Locators_Project.test_Selenium_11_Projects_VWO.test_verify_login_app_vwo&quot;" />
+      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
+      <method v="2" />
+    </configuration>
+    <configuration name="Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_12_Projects_VWO_FT.test_negative_vwo_free_trail_project3" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
+      <module name="PyATB6xLearningSelenium" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="_new_additionalArguments" value="&quot;&quot;" />
+      <option name="_new_target" value="&quot;src.ex_04_Selenium_Locators_Project.test_Selenium_12_Projects_VWO_FT.test_negative_vwo_free_trail_project3&quot;" />
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
@@ -119,21 +136,6 @@
       <option name="_new_targetType" value="&quot;PYTHON&quot;" />
       <method v="2" />
     </configuration>
-    <configuration name="Python tests for src.task.mini_project_2_selenium.test_project_1_IDrive360_positive" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
-      <module name="PyATB6xLearningSelenium" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-      <option name="IS_MODULE_SDK" value="true" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="_new_additionalArguments" value="&quot;&quot;" />
-      <option name="_new_target" value="&quot;src.task.mini_project_2_selenium.test_project_1_IDrive360_positive&quot;" />
-      <option name="_new_targetType" value="&quot;PYTHON&quot;" />
-      <method v="2" />
-    </configuration>
     <configuration name="Python tests for src.task.mini_project_2_selenium.test_project_2_IDrive360_positive" type="tests" factoryName="Autodetect" temporary="true" nameIsGenerated="true">
       <module name="PyATB6xLearningSelenium" />
       <option name="ENV_FILES" value="" />
@@ -151,11 +153,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="Python tests.Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_12_Projects_VWO_FT.test_negative_vwo_free_trail_project3" />
+        <item itemvalue="Python tests.Python tests for src.ex_04_Selenium_Locators_Project.test_Selenium_11_Projects_VWO.test_verify_login_app_vwo" />
         <item itemvalue="Python tests.Python tests for src.task.mini_project_2_Selenium.test_project_2_idrive360_positive" />
         <item itemvalue="Python tests.Python tests for src.task.mini_project_2_Selenium.test_project_2_IDrive360_positive" />
         <item itemvalue="Python tests.Python tests for src.task.mini_project_2_selenium.test_project_2_IDrive360_positive" />
-        <item itemvalue="Python tests.Python tests for src.task.mini_project_2_selenium.test_project_1_IDrive360_positive" />
-        <item itemvalue="Python tests.Python tests for src.ex_03_Selenium_Mini_Projects_Locators.test_Selenium_08_Project_1.test_project_1_katalon_positive" />
       </list>
     </recent_temporary>
   </component>
@@ -198,13 +200,22 @@
       <option name="project" value="LOCAL" />
       <updated>1768396448066</updated>
     </task>
-    <option name="localTasksCounter" value="4" />
+    <task id="LOCAL-00004" summary="6 jan code">
+      <option name="closed" value="true" />
+      <created>1768492932600</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1768492932600</updated>
+    </task>
+    <option name="localTasksCounter" value="5" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
     <MESSAGE value="23 dec mini project" />
     <MESSAGE value="25 dec mini project task" />
     <MESSAGE value="25 dec mini project 2 task" />
-    <option name="LAST_COMMIT_MESSAGE" value="25 dec mini project 2 task" />
+    <MESSAGE value="6 jan code" />
+    <option name="LAST_COMMIT_MESSAGE" value="6 jan code" />
   </component>
 </project>
